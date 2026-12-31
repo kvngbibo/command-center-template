@@ -84,7 +84,7 @@ Settings count from the next deploy. Keep `settings.private.json` somewhere safe
 ## 7. Check the lock
 
 - Your address in a private window: the Cloudflare sign-in page.
-- Signed in with your email: your dashboard.
+- Signed in with your email: your dashboard. Until the `FEED` webhook is connected, it shows **Can't reach your numbers** and `FEED_URL is missing or not an https address`. That is expected: your sign-in worked.
 - Signed in with another email: refused.
 - The `pages.dev` address: `not found`.
 
