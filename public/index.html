@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08090b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Command">
+<title>Command Center</title>
+<link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" type="module"></script>
+</head>
+<body>
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+<div class="page">
+  <header class="top">
+    <button type="button" class="hb" id="back" aria-label="Back" hidden></button>
+    <div class="top-t"><p id="sub">Connecting</p><h1 id="title" tabindex="-1">Command Center</h1></div>
+    <button type="button" class="hb" id="bell" data-go="needs" aria-label="Alerts"></button>
+    <button type="button" class="hb" id="refresh" aria-label="Refresh"></button>
+  </header>
+  <main id="main"><div class="sk big"></div><div class="sk"></div><div class="sk"></div></main>
+  <noscript><p class="p">This app needs JavaScript.</p></noscript>
+</div>
+<dialog id="sheet" aria-labelledby="sheetTitle">
+  <h2 id="sheetTitle"></h2>
+  <p id="sheetText"></p>
+  <dl class="kv" id="sheetFacts"></dl>
+  <div class="sheet-btns"><button type="button" class="btn" id="sheetNo">Cancel</button><button type="button" class="btn main" id="sheetYes"></button></div>
+</dialog>
+<div class="toast" id="toast" role="status" hidden><span id="toastText"></span><button type="button" id="toastUndo">Undo</button></div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "command-center-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A phone-first business dashboard on Cloudflare Pages, behind Cloudflare Access, fed by n8n or any backend that returns JSON.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings local/start.mjs",
+    "test": "node --no-warnings --test tests/*.test.mjs",
+    "settings": "node scripts/make-settings.mjs"
+  }
+}

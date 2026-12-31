@@ -1,0 +1,7 @@
+# your own settings: never commit them
+settings.private.json
+wrangler.toml
+.dev.vars
+.env*
+.wrangler/
+node_modules/
