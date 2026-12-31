@@ -37,9 +37,14 @@ In the Cloudflare dashboard open **Workers & Pages > command-center > Custom dom
 
 ## 4. Lock it with Cloudflare Access
 
+The first time you open Zero Trust, Cloudflare asks for a team name, a plan and payment details. The Free plan still asks for them but does not charge you.
+
 1. Open **Zero Trust > Access controls > Applications** and add a **Self-hosted** application.
 2. Set its address to `command.your-domain.com`, with no path, so it covers everything.
 3. Add one **Allow** policy that includes only your own email address.
+
+   New accounts sign in with a Cloudflare account, so use your Cloudflare email in the policy. For a code by email, or another address, add One-time PIN under Zero Trust > Integrations > Identity providers.
+
 4. Open the application again and copy the **Application Audience (AUD) Tag** under **Additional settings**.
 5. Note your team name: the part before `.cloudflareaccess.com`.
 
